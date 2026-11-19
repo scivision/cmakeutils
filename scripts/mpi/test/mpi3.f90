@@ -1,7 +1,6 @@
 program hw_mpi
 !!    Each process prints out a "Hello, world!" message with a process ID
 !!  Original Author:  John Burkardt
-!!  Modified: Michael Hirsch, Ph.D.
 
 use mpi_f08, only : mpi_init, mpi_comm_size, mpi_comm_world, mpi_wtime, mpi_comm_rank, mpi_finalize
 use, intrinsic:: iso_fortran_env, only: dp=>real64, compiler_version

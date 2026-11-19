@@ -1,7 +1,12 @@
 cmake_minimum_required(VERSION 3.20...3.30)
 
+if(CMAKE_VERSION VERSION_GREATER_EQUAL 4.3)
+  set(_spdx_license SPDX_LICENSE "MIT")
+endif()
+
 project(CMakeDemos
 LANGUAGES C CXX
+${_spdx_license}
 DESCRIPTION "Demonstrate CMake usage"
 HOMEPAGE_URL https://github.com/scivision/cmake-utils)
 
